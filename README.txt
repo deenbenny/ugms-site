@@ -24,5 +24,8 @@ A responsive one-page website starter for United Gospel Missionary Society.
 ## Editing
 Open `index.html` in a code editor. Images are in the `assets/` folder.
 
-## Source fidelity
-The logo, ministry photographs, names, ministry locations, prayer descriptions, staff and leadership names, tuition-centre counts and bank details in this starter are based on the UGMS Prayer Requests PDF dated 4 December 2026 supplied in the conversation. Review all details with UGMS before publication, especially time-sensitive counts and financial information.
+## Content notes
+Names, locations, tuition-centre counts and bank details are supplied by UGMS. Review time-sensitive counts and financial information with UGMS before each publication.
+
+## Before sharing links
+The social-share image in `index.html` (`og:image`) uses a relative path. Once the live domain is known, change it to the full address (for example https://your-domain/assets/logo.png) so WhatsApp and Facebook previews show it.
