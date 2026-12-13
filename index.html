@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#6a1b61">
   <meta name="description" content="United Gospel Missionary Society — sharing the love of Christ through missionary service, community outreach and children's education.">
   <title>UGMS | United Gospel Missionary Society</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -121,10 +123,12 @@
     .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .gallery figure{margin:0;background:#fff;border:1px solid var(--line);padding:8px}
     .gallery img{width:100%;height:210px;object-fit:cover}
+    .gallery video{width:100%;height:210px;object-fit:cover;background:#000;display:block}
+    .gallery-title{margin:34px 0 14px;font-size:20px}
     .gallery figcaption{font-size:12px;color:var(--muted);padding:9px 4px 3px}
     .leadership-photo{width:min(520px,100%);margin:24px auto 0;border:8px solid white;box-shadow:0 8px 26px rgba(106,27,97,.08)}
     .note{font-size:11px;color:#85768a}
-    @media(max-width:700px){.directory,.prayer-list{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:145px}}
+    @media(max-width:700px){.directory,.prayer-list{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img,.gallery video{height:145px}}
 
     @media(max-width:900px){.links{gap:12px;font-size:12px}.hero-inner{grid-template-columns:1fr .7fr}.hero-card img{height:250px}.cards{grid-template-columns:repeat(2,1fr)}.centres{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:700px){.topbar .wrap{justify-content:center;text-align:center}.nav{height:72px}.brand img{width:48px;height:48px}.brand strong{font-size:13px}.menu{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.links .btn{width:100%}.hero-inner{grid-template-columns:1fr;padding:60px 0;gap:28px}.hero-card{max-width:430px;transform:none}.hero-card img{height:240px}.hero p{font-size:15px}section{padding:60px 0}.about-grid,.prayer,.donate-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}.about-photo img{height:300px}.values{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.centres{grid-template-columns:repeat(2,1fr)}.mission-inner{display:block}.mission-inner .btn{margin-top:22px}.prayer{padding:22px}.qrbox{flex-direction:column;align-items:flex-start}.bankrow{grid-template-columns:110px 1fr}}
@@ -267,12 +271,54 @@
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">In Pictures</div><h2>UGMS Ministry Gallery</h2><p>Photographs reproduced from the UGMS prayer-request PDF.</p></div>
         <div class="gallery">
-          <figure><img src="assets/ministry-gathering-1.png" alt="Ministry gathering"><figcaption>Ministry gathering</figcaption></figure>
-          <figure><img src="assets/ministry-gathering-2.png" alt="Community prayer meeting"><figcaption>Community prayer meeting</figcaption></figure>
-          <figure><img src="assets/children-tuition-1.png" alt="Children at a tuition centre"><figcaption>Tuition centre children</figcaption></figure>
-          <figure><img src="assets/children-tuition-2.png" alt="Children at a tuition centre"><figcaption>Children's educational support</figcaption></figure>
-          <figure><img src="assets/children-tuition-3.png" alt="Children at Umarkot tuition centre"><figcaption>Umarkot tuition centre</figcaption></figure>
-          <figure><img src="assets/tailoring-project.png" alt="Tailoring project"><figcaption>Jaypore tailoring project</figcaption></figure>
+          <figure><img src="assets/gallery/images/Pastor%20Basawaraj%20Bidar.jpeg" alt="Pastor Basawaraj Bidar" loading="lazy"><figcaption>Pastor Basawaraj Bidar</figcaption></figure>
+          <figure><img src="assets/gallery/images/Rahamath%20nagar%20tuition%20center.jpeg" alt="Rahamath nagar tuition center" loading="lazy"><figcaption>Rahamath nagar tuition center</figcaption></figure>
+          <figure><img src="assets/gallery/images/Umarkot%20Odisha.jpeg" alt="Umarkot Odisha" loading="lazy"><figcaption>Umarkot Odisha</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Apar Paudha Dehradun</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Apar%20Paudha%20Dehradun/1.jpeg" alt="Apar Paudha Dehradun photo 1" loading="lazy"><figcaption>Apar Paudha Dehradun</figcaption></figure>
+          <figure><img src="assets/gallery/images/Apar%20Paudha%20Dehradun/2.jpeg" alt="Apar Paudha Dehradun photo 2" loading="lazy"><figcaption>Apar Paudha Dehradun</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Aurad Taluka Bidar District Karnataka</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Aurad%20Taluka%20Bidar%20District%20Karnataka/1.jpeg" alt="Aurad Taluka Bidar District Karnataka photo 1" loading="lazy"><figcaption>Aurad Taluka Bidar District Karnataka</figcaption></figure>
+          <figure><img src="assets/gallery/images/Aurad%20Taluka%20Bidar%20District%20Karnataka/2.jpeg" alt="Aurad Taluka Bidar District Karnataka photo 2" loading="lazy"><figcaption>Aurad Taluka Bidar District Karnataka</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Aurad Taluka Bidar District Karnataka1</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Aurad%20Taluka%20Bidar%20District%20Karnataka1/1.jpeg" alt="Aurad Taluka Bidar District Karnataka1 photo 1" loading="lazy"><figcaption>Aurad Taluka Bidar District Karnataka1</figcaption></figure>
+          <figure><img src="assets/gallery/images/Aurad%20Taluka%20Bidar%20District%20Karnataka1/2.jpeg" alt="Aurad Taluka Bidar District Karnataka1 photo 2" loading="lazy"><figcaption>Aurad Taluka Bidar District Karnataka1</figcaption></figure>
+          <figure><img src="assets/gallery/images/Aurad%20Taluka%20Bidar%20District%20Karnataka1/4.jpeg" alt="Aurad Taluka Bidar District Karnataka1 photo 3" loading="lazy"><figcaption>Aurad Taluka Bidar District Karnataka1</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Madhya Pradesh</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Madhya%20Pradesh/1.jpeg" alt="Madhya Pradesh photo 1" loading="lazy"><figcaption>Madhya Pradesh</figcaption></figure>
+          <figure><img src="assets/gallery/images/Madhya%20Pradesh/3.jpeg" alt="Madhya Pradesh photo 2" loading="lazy"><figcaption>Madhya Pradesh</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Pastor Devakumar Villiyanur Puducherry</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Pastor%20Devakumar%20Villiyanur%20Puducherry/1.jpeg" alt="Pastor Devakumar Villiyanur Puducherry photo 1" loading="lazy"><figcaption>Pastor Devakumar Villiyanur Puducherry</figcaption></figure>
+          <figure><img src="assets/gallery/images/Pastor%20Devakumar%20Villiyanur%20Puducherry/2.jpeg" alt="Pastor Devakumar Villiyanur Puducherry photo 2" loading="lazy"><figcaption>Pastor Devakumar Villiyanur Puducherry</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Velappana halli</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Velappana%20halli/1.jpeg" alt="Velappana halli photo 1" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><img src="assets/gallery/images/Velappana%20halli/2.jpeg" alt="Velappana halli photo 2" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><img src="assets/gallery/images/Velappana%20halli/3.jpeg" alt="Velappana halli photo 3" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><img src="assets/gallery/images/Velappana%20halli/4.jpeg" alt="Velappana halli photo 4" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><img src="assets/gallery/images/Velappana%20halli/5.jpeg" alt="Velappana halli photo 5" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><img src="assets/gallery/images/Velappana%20halli/6.jpeg" alt="Velappana halli photo 6" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><img src="assets/gallery/images/Velappana%20halli/7.jpeg" alt="Velappana halli photo 7" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
+          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/1.mp4" aria-label="Velappana halli video 1"></video><figcaption>Velappana halli — video 1</figcaption></figure>
+          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/3.mp4" aria-label="Velappana halli video 2"></video><figcaption>Velappana halli — video 2</figcaption></figure>
+          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/4.mp4" aria-label="Velappana halli video 3"></video><figcaption>Velappana halli — video 3</figcaption></figure>
+        </div>
+        <h3 class="gallery-title">Virusampatti tution centre</h3>
+        <div class="gallery">
+          <figure><img src="assets/gallery/images/Virusampatti%20tution%20centre/1.jpeg" alt="Virusampatti tution centre photo 1" loading="lazy"><figcaption>Virusampatti tution centre</figcaption></figure>
+          <figure><img src="assets/gallery/images/Virusampatti%20tution%20centre/2.jpeg" alt="Virusampatti tution centre photo 2" loading="lazy"><figcaption>Virusampatti tution centre</figcaption></figure>
+          <figure><img src="assets/gallery/images/Virusampatti%20tution%20centre/3.jpeg" alt="Virusampatti tution centre photo 3" loading="lazy"><figcaption>Virusampatti tution centre</figcaption></figure>
         </div>
         <p class="note">Please ensure the society has permission from the people shown, and from parents or guardians where children are pictured, before publishing these photographs publicly.</p>
       </div>
@@ -313,7 +359,7 @@
     <div><h3>United Gospel Missionary Society</h3><p>Sharing the love of Christ through missionary service, community outreach and children's educational support.</p></div>
     <div><h3>Explore</h3><p><a href="#about">About UGMS</a><br><a href="#ministries">Our Ministries</a><br><a href="#centres">Tuition Centres</a><br><a href="#prayer">Prayer Requests</a></p></div>
     <div><h3>Contact</h3><p>Benson Town, Bengaluru, Karnataka<br><a href="mailto:ugmsfoundergs@gmail.com">ugmsfoundergs@gmail.com</a><br><a href="tel:+919620591818">+91 96205 91818</a></p></div>
-  </div><div class="foot-bottom"><span>© <span id="year"></span> United Gospel Missionary Society</span><span>Content and photographs based on UGMS Prayer Requests dated 4 December 2026.</span></div></div></footer>
+  </div><div class="foot-bottom"><span>© <span id="year"></span> United Gospel Missionary Society</span></div></div></footer>
   <script>
     document.getElementById("year").textContent=new Date().getFullYear();
     document.getElementById("contactForm").addEventListener("submit",function(e){
