@@ -40,3 +40,7 @@ Edit `index.html` in a text editor, then upload the changed files to the server.
 5. Staff, Governing Body and General Body names: search for `id="people"`.
 6. Photos: put new files in `assets/gallery/images/<Place name>/` and add a matching `<figure>` in the gallery section. Keep image width to about 1200px. Give a replaced photo a new file name, because the server caches images.
 7. After uploading, open the live site and check the page on a phone.
+
+Extra steps when you change the page:
+- In `sitemap.xml`, change the `lastmod` date to the day you updated the site.
+- Gallery photos have a small copy in `assets/gallery/thumbs/` (same folder and file name, about 600px wide) used in the grid. When you add a photo, make a small copy there too and set `data-full` to the full-size path (copy an existing gallery photo's markup).
