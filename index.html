@@ -161,6 +161,17 @@
     footer{background:#2a0a26}
     footer h3{text-transform:uppercase;letter-spacing:1.5px;font-size:14px;color:#fff}
     @media(min-width:1000px){.centres{grid-template-columns:repeat(4,1fr)}}
+
+    .gallery img{cursor:zoom-in}
+    .lightbox{position:fixed;inset:0;z-index:100;background:rgba(20,5,18,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(1200px,94vw);max-height:80vh;object-fit:contain;border-radius:3px}
+    .lightbox p{color:#f2e6f1;font-size:14px;margin:14px 0 0;text-align:center}
+    .lightbox button{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:26px;line-height:1;cursor:pointer}
+    .lightbox button:hover{background:rgba(255,255,255,.3)}
+    .lightbox .lb-close{top:18px;right:18px}
+    .lightbox .lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+    .lightbox .lb-next{right:18px;top:50%;transform:translateY(-50%)}
   </style>
 </head>
 <body>
@@ -200,7 +211,7 @@
 
     <section id="about">
       <div class="wrap about-grid">
-        <div class="about-photo"><img src="assets/ministry-gathering-1.png" alt="Community gathered for ministry"></div>
+        <div class="about-photo"><img src="assets/gallery/images/Rahamath%20nagar%20tuition%20center.jpeg" alt="Children studying with their teacher at the Rahamath Nagar tuition centre"></div>
         <div class="about-copy">
           <div class="eyebrow">Who We Are</div><h2>A ministry rooted in faith and service.</h2>
           <p>United Gospel Missionary Society (UGMS) is a Christian missionary society based in Benson Town, Bengaluru, Karnataka. The society supports missionary families and local ministry initiatives, seeking to share the Gospel and care for communities.</p>
@@ -292,7 +303,7 @@
           <article class="person"><p>Mr. Kalyan Kumar</p></article><article class="person"><p>Mr. Ratna Kumar</p></article>
           <article class="person"><p>Mr. V. Jayakumar</p></article><article class="person"><p>Mr. C. P. Manoharan</p></article>
         </div>
-        <img class="leadership-photo" src="assets/leadership.png" alt="UGMS leadership group photograph">
+        <img class="leadership-photo" src="assets/general-body.png" alt="UGMS General Body group photograph" loading="lazy">
       </div>
     </section>
 
@@ -389,7 +400,26 @@
     <div><h3>Explore</h3><p><a href="#about">About UGMS</a><br><a href="#ministries">Our Ministries</a><br><a href="#centres">Tuition Centres</a><br><a href="#prayer">Prayer Requests</a></p></div>
     <div><h3>Contact</h3><p>Benson Town, Bengaluru, Karnataka<br><a href="mailto:ugmsfoundergs@gmail.com">ugmsfoundergs@gmail.com</a><br><a href="tel:+919620591818">+91 96205 91818</a></p></div>
   </div><div class="foot-bottom"><span>© <span id="year"></span> United Gospel Missionary Society</span></div></div></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-prev" aria-label="Previous photo">&#8249;</button>
+    <img alt=""><p></p>
+    <button class="lb-next" aria-label="Next photo">&#8250;</button>
+  </div>
   <script>
+    (function(){
+      const imgs=[...document.querySelectorAll(".gallery img")];
+      const lb=document.getElementById("lightbox"),big=lb.querySelector("img"),cap=lb.querySelector("p");
+      let i=0;
+      function show(n){i=(n+imgs.length)%imgs.length;const im=imgs[i];big.src=im.src;big.alt=im.alt;const c=im.parentElement.querySelector("figcaption");cap.textContent=c?c.textContent:im.alt;lb.classList.add("open")}
+      function close(){lb.classList.remove("open");big.removeAttribute("src")}
+      imgs.forEach((im,n)=>im.addEventListener("click",()=>show(n)));
+      lb.querySelector(".lb-close").onclick=close;
+      lb.querySelector(".lb-prev").onclick=()=>show(i-1);
+      lb.querySelector(".lb-next").onclick=()=>show(i+1);
+      lb.addEventListener("click",e=>{if(e.target===lb)close()});
+      document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(i-1);if(e.key==="ArrowRight")show(i+1)});
+    })();
     document.getElementById("year").textContent=new Date().getFullYear();
     document.getElementById("contactForm").addEventListener("submit",function(e){
       e.preventDefault();
