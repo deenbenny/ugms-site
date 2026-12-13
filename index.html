@@ -250,6 +250,15 @@
     #contactForm label{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:-6px}
     .updated{margin-top:10px;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--red)}
     @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+    /* Round 6: tablet nav + anchor offset */
+    html{scroll-padding-top:112px}
+    @media(max-width:1100px){
+      .menu{display:block}
+      .links{display:none;position:absolute;top:106px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid var(--line);box-shadow:0 8px 16px rgba(0,0,0,.08);flex-direction:column;align-items:flex-start;gap:14px;font-size:14px}
+      .links.open{display:flex}
+      .links .btn{width:100%}
+    }
+    @media(max-width:700px){html{scroll-padding-top:80px}.links{top:72px}}
   </style>
 </head>
 <body>
@@ -258,7 +267,7 @@
   <header>
     <div class="wrap nav">
       <a class="brand" href="#home"><img src="assets/logo.jpg" alt="UGMS logo"><div><strong>United Gospel Missionary Society</strong><span>UGMS</span></div></a>
-      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+      <button class="menu" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
       <nav class="links">
         <a href="#about">About</a><a href="#ministries">Ministries</a><a href="#centres">Tuition Centres</a><a href="#people">Our Team</a><a href="#prayer">Prayer</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn" href="#donate">Support the Mission</a>
       </nav>
@@ -470,6 +479,15 @@
   </div>
   <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
   <script>
+    (function(){
+      const b=document.getElementById("menuBtn"),l=document.querySelector(".links");
+      if(!b||!l)return;
+      const set=o=>{l.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Close navigation":"Open navigation");b.textContent=o?"✕":"☰"};
+      b.addEventListener("click",()=>set(!l.classList.contains("open")));
+      document.addEventListener("keydown",e=>{if(e.key==="Escape"&&l.classList.contains("open")){set(false);b.focus()}});
+      l.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>set(false)));
+      matchMedia("(min-width:1101px)").addEventListener("change",e=>{if(e.matches)set(false)});
+    })();
     (function(){
       const t=document.getElementById("toTop");
       addEventListener("scroll",()=>t.classList.toggle("show",scrollY>700),{passive:true});
