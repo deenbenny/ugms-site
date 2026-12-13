@@ -11,6 +11,7 @@
   <meta property="og:description" content="Reach the unreachable all over the nation. Missionary service, tuition centres and community outreach across India.">
   <meta property="og:image" content="assets/logo.png">
   <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"United Gospel Missionary Society","alternateName":"UGMS","email":"ugmsfoundergs@gmail.com","telephone":"+91 96205 91818","address":{"@type":"PostalAddress","streetAddress":"No. 8, Old No. 10, Ground Floor, 2nd Cross, Annayappa Block, Benson Town","addressLocality":"Bengaluru","postalCode":"560046","addressRegion":"Karnataka","addressCountry":"IN"}}</script>
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -227,6 +228,19 @@
     .foot-bottom{font-size:13px}
     .note{font-size:13px}
     .brand span{font-size:14px}
+    /* Round 3 */
+    .value span{display:block;font-size:14px;line-height:1.5;margin-top:4px}
+    .photo-link{margin-top:10px}
+    .to-top{position:fixed;right:18px;bottom:18px;z-index:30;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:none;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+    .to-top.show{display:flex}
+    @media(max-width:700px){
+      .hero{padding:0}
+      .hero-inner{min-height:0;padding:48px 0 40px}
+      .centres{grid-template-columns:1fr}
+      .directory.names{grid-template-columns:repeat(2,1fr);gap:10px}
+      .directory.names .person{padding:12px 14px}
+      .directory.names .person p{font-size:15px}
+    }
   </style>
 </head>
 <body>
@@ -276,15 +290,15 @@
         <div class="section-head"><div class="eyebrow">Mission Fields</div><h2>Pastors & Ministry Locations</h2>
         </div>
         <div class="directory">
-          <article class="person"><h3>Pastor Gopal Jeet</h3><p><b>Upper Paundha, Dehradun – Uttarakhand</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Uttarakhand.</p></article>
-          <article class="person"><h3>Pastor Mahendra Kumar Armo</h3><p><b>Bargai, Dindori – Madhya Pradesh</b><br>Pray for his family, his ministry field, and all the believers in Madhya Pradesh.</p></article>
-          <article class="person"><h3>Pastor C. Vaira Muthu</h3><p><b>Umarkot, Odisha</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Umarkot, Odisha.</p></article>
+          <article class="person"><h3>Pastor Gopal Jeet</h3><p><b>Upper Paundha, Dehradun – Uttarakhand</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Uttarakhand.<br><a class="text-link photo-link" href="#gallery" data-g="Apar Paudha Dehradun">View photos →</a></p></article>
+          <article class="person"><h3>Pastor Mahendra Kumar Armo</h3><p><b>Bargai, Dindori – Madhya Pradesh</b><br>Pray for his family, his ministry field, and all the believers in Madhya Pradesh.<br><a class="text-link photo-link" href="#gallery" data-g="Madhya Pradesh">View photos →</a></p></article>
+          <article class="person"><h3>Pastor C. Vaira Muthu</h3><p><b>Umarkot, Odisha</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Umarkot, Odisha.<br><a class="text-link photo-link" href="#gallery" data-g="Umarkot Odisha">View photos →</a></p></article>
           <article class="person"><h3>Pastor Abraham</h3><p><b>Jaypore, Koraput – Odisha</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Jaypore, Koraput, Odisha.</p></article>
-          <article class="person"><h3>Pastor Sanjay</h3><p><b>Aurad, Bidar – Karnataka</b><br>Pray for his family, his six children, four of whom are pursuing their studies, his ministry field, and all the believers in Karnataka.</p></article>
-          <article class="person"><h3>Pastor Basawaraj</h3><p><b>Amdalpad, Bidar – Karnataka</b><br>Pray for his family, his three children who are pursuing their studies, his ministry field, and all the believers in Amdalpad, Bidar, Karnataka.</p></article>
-          <article class="person"><h3>Pastor Samuel</h3><p><b>Velapana Halli – Karnataka</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Karnataka.</p></article>
-          <article class="person"><h3>Pastor S. Devakumar</h3><p><b>Pondichéry</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Pondichéry.</p></article>
-          <article class="person"><h3>Pastor Abraham Lingan</h3><p><b>Virusampatti, Vilathikulam – Tamil Nadu</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Vilathikulam, Tamil Nadu.</p></article>
+          <article class="person"><h3>Pastor Sanjay</h3><p><b>Aurad, Bidar – Karnataka</b><br>Pray for his family, his six children, four of whom are pursuing their studies, his ministry field, and all the believers in Karnataka.<br><a class="text-link photo-link" href="#gallery" data-g="Aurad Taluka Bidar District Karnataka">View photos →</a></p></article>
+          <article class="person"><h3>Pastor Basawaraj</h3><p><b>Amdalpad, Bidar – Karnataka</b><br>Pray for his family, his three children who are pursuing their studies, his ministry field, and all the believers in Amdalpad, Bidar, Karnataka.<br><a class="text-link photo-link" href="#gallery" data-g="Pastor Basawaraj Bidar">View photos →</a></p></article>
+          <article class="person"><h3>Pastor Samuel</h3><p><b>Velapana Halli – Karnataka</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Karnataka.<br><a class="text-link photo-link" href="#gallery" data-g="Velappana halli">View photos →</a></p></article>
+          <article class="person"><h3>Pastor S. Devakumar</h3><p><b>Pondichéry</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Pondichéry.<br><a class="text-link photo-link" href="#gallery" data-g="Pastor Devakumar Villiyanur Puducherry">View photos →</a></p></article>
+          <article class="person"><h3>Pastor Abraham Lingan</h3><p><b>Virusampatti, Vilathikulam – Tamil Nadu</b><br>Pray for his family, his two children who are pursuing their studies, his ministry field, and all the believers in Vilathikulam, Tamil Nadu.<br><a class="text-link photo-link" href="#gallery" data-g="Virusampatti tution centre">View photos →</a></p></article>
         </div>
       </div>
     </section>
@@ -313,14 +327,14 @@
           <article class="person"><h3>Honorary Accountant</h3><p>Pray for his continued support and guidance, as well as for his family.</p></article>
         </div>
         <div class="section-head" style="margin:38px auto 22px"><h2 style="font-size:30px">Governing Body</h2></div>
-        <div class="directory">
+        <div class="directory names">
           <article class="person"><p>Mr. Vijaya Sankar</p></article><article class="person"><p>Mr. Samuel Blessington</p></article>
           <article class="person"><p>Mrs. Jenil Kiruba</p></article><article class="person"><p>Mrs. Vijila Nesa Malar</p></article>
           <article class="person"><p>Mr. Paul Visvanathan</p></article><article class="person"><p>Mr. R. Dhinakaran</p></article>
           <article class="person"><p>Mr. Veerapatheeran</p></article>
         </div>
         <div class="section-head" style="margin:38px auto 22px"><h2 style="font-size:30px">General Body</h2></div>
-        <div class="directory">
+        <div class="directory names">
           <article class="person"><p>Mrs. Jenifer Vijay Muthuraj</p></article><article class="person"><p>Mrs. Lysa Jeba Prakash Johnson</p></article>
           <article class="person"><p>Mr. Swamidas</p></article><article class="person"><p>Mr. Ravindran</p></article>
           <article class="person"><p>Mr. Kalyan Kumar</p></article><article class="person"><p>Mr. Ratna Kumar</p></article>
@@ -390,8 +404,8 @@
           <figure><img src="assets/gallery/images/Velappana%20halli/5.jpeg" alt="Velappana halli photo 5" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
           <figure><img src="assets/gallery/images/Velappana%20halli/6.jpeg" alt="Velappana halli photo 6" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
           <figure><img src="assets/gallery/images/Velappana%20halli/7.jpeg" alt="Velappana halli photo 7" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
-          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/1.mp4" aria-label="Velappana halli video 1"></video><figcaption>Velappana halli — video 1</figcaption></figure>
-          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/3.mp4" aria-label="Velappana halli video 2"></video><figcaption>Velappana halli — video 2</figcaption></figure>
+          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/1.mp4" poster="assets/gallery/videos/Velappana%20halli/poster-1.jpg" aria-label="Velappana halli video 1"></video><figcaption>Velappana halli — video 1</figcaption></figure>
+          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/3.mp4" poster="assets/gallery/videos/Velappana%20halli/poster-3.jpg" aria-label="Velappana halli video 2"></video><figcaption>Velappana halli — video 2</figcaption></figure>
         </div>
         <h3 class="gallery-title">Virusampatti tution centre</h3>
         <div class="gallery">
@@ -427,6 +441,7 @@
           <div class="contact-info"><h3>Contact details</h3>
             <div class="contact-item"><small>Address</small>No. 8, Old No. 10, Ground Floor, 2nd Cross,<br>Annayappa Block, Benson Town,<br>Bengaluru – 560 046, Karnataka, India</div>
             <div class="contact-item"><small>Email</small><a href="mailto:ugmsfoundergs@gmail.com">ugmsfoundergs@gmail.com</a></div>
+            <div class="contact-item"><small>WhatsApp</small><a href="https://wa.me/919620591818?text=Hello%20UGMS%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener">Chat on WhatsApp →</a></div>
             <div class="contact-item"><small>Phone</small><a href="tel:+919620591818">+91 96205 91818</a></div>
             <div class="contact-item"><small>Directions</small><a href="https://www.google.com/maps/search/?api=1&query=Annayappa+Block+Benson+Town+Bengaluru+560046" target="_blank" rel="noopener">View on Google Maps →</a></div>
           </div>
@@ -447,7 +462,21 @@
     <img alt=""><p></p>
     <button class="lb-next" aria-label="Next photo">&#8250;</button>
   </div>
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
   <script>
+    (function(){
+      const t=document.getElementById("toTop");
+      addEventListener("scroll",()=>t.classList.toggle("show",scrollY>700),{passive:true});
+      document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".links").classList.remove("open")));
+      const wrap=document.getElementById("galleryWrap");
+      document.querySelectorAll(".photo-link").forEach(a=>a.addEventListener("click",e=>{
+        e.preventDefault();
+        if(wrap)wrap.classList.add("expanded");
+        const g=a.dataset.g.toLowerCase();
+        const el=[...document.querySelectorAll(".gallery-title,.gallery figcaption")].find(x=>x.textContent.trim().toLowerCase().startsWith(g));
+        (el||document.getElementById("gallery")).scrollIntoView({behavior:"smooth",block:"center"});
+      }));
+    })();
     document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",()=>{
       const t=b.dataset.copy,done=()=>{const o=b.textContent;b.textContent="Copied";setTimeout(()=>b.textContent=o,1500)};
       if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,()=>{});else{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();done()}
