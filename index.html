@@ -185,6 +185,22 @@
     .vm-card h2{font-size:28px;font-weight:800;color:var(--green)}
     .vm-card p{font-size:16px}
     .vm-card blockquote{font-size:15px}
+    /* Layout refinements */
+    .gallery{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:16px}
+    .gallery figure{flex:0 1 calc(33.333% - 11px);min-width:0}
+    @media(max-width:700px){.gallery figure{flex-basis:calc(50% - 8px)}}
+    .gallery-wrap .extra{display:none}
+    .gallery-wrap.expanded figure.extra,.gallery-wrap.expanded h3.extra{display:block}
+    .gallery-wrap.expanded .gallery.extra{display:flex}
+    .gallery-more{display:block;margin:30px auto 0;cursor:pointer}
+    .directory>:last-child:nth-child(odd),.prayer-list>:last-child:nth-child(odd){grid-column:1/-1}
+    .card p,.prayer-item p,.person p,.vm-card p{font-size:15px;line-height:1.6}
+    .centre p{font-size:14px}
+    .centre{padding:0 0 20px;overflow:hidden}
+    .centre img{width:100%;height:150px;object-fit:cover;margin-bottom:16px}
+    .centre .num,.centre h3,.centre p{padding:0 18px}
+    .links a{white-space:nowrap}
+    .links .btn{padding:12px 24px;letter-spacing:1.2px}
   </style>
 </head>
 <body>
@@ -194,21 +210,12 @@
       <a class="brand" href="#home"><img src="assets/logo.png" alt="UGMS logo"><div><strong>United Gospel Missionary Society</strong><span>UGMS</span></div></a>
       <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
       <nav class="links">
-        <a href="#about">About</a><a href="#ministries">Ministries</a><a href="#centres">Tuition Centres</a><a href="#prayer">Prayer</a><a href="#people">Our Team</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn" href="#donate">Support the Mission</a>
+        <a href="#about">About</a><a href="#ministries">Ministries</a><a href="#centres">Tuition Centres</a><a href="#people">Our Team</a><a href="#prayer">Prayer</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn" href="#donate">Support the Mission</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="vm" id="vision">
-      <div class="wrap">
-        <div class="vm-grid">
-          <div class="vm-card"><h2>Vision</h2><p><strong>Evangelism - Transform - Stewardship - Disciple.</strong></p><blockquote>“For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.”<cite>John 3:16</cite></blockquote></div>
-          <div class="vm-card"><h2>Mission</h2><blockquote>“Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”<cite>Matthew 28:19-20</cite></blockquote></div>
-          <div class="vm-card"><h2>Statement</h2><p style="font-size:19px;font-weight:700;color:var(--green)">Reach the unreachable all over the nation.</p></div>
-        </div>
-      </div>
-    </section>
     <section class="hero" id="home">
       <div class="wrap hero-inner">
         <div>
@@ -219,6 +226,15 @@
           <div class="verse">“...everyone who believes in him may not perish but may have eternal life.”<br><b>John 3:16</b></div>
         </div>
         <figure class="hero-card"><img src="assets/gallery/images/Aurad%20Taluka%20Bidar%20District%20Karnataka1/1.jpeg" alt="UGMS ministry gathering in Aurad Taluka, Bidar District, Karnataka"><figcaption>Serving families and communities through local ministry.</figcaption></figure>
+      </div>
+    </section>
+    <section class="vm" id="vision">
+      <div class="wrap">
+        <div class="vm-grid">
+          <div class="vm-card"><h2>Vision</h2><p><strong>Evangelism - Transform - Stewardship - Disciple.</strong></p><blockquote>“For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.”<cite>John 3:16</cite></blockquote></div>
+          <div class="vm-card"><h2>Mission</h2><blockquote>“Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”<cite>Matthew 28:19-20</cite></blockquote></div>
+          <div class="vm-card"><h2>Statement</h2><p style="font-size:19px;font-weight:700;color:var(--green)">Reach the unreachable all over the nation.</p></div>
+        </div>
       </div>
     </section>
 
@@ -262,43 +278,22 @@
         <div class="section-head"><div class="eyebrow">Educational Support</div><h2>Our Tuition Centres</h2>
         </div>
         <div class="centres">
-          <div class="centre"><div class="num">24</div><h3>Yerappanahalli Tuition Centre</h3><p>Karnataka<br>Pray for the children and Mrs. Lydia Blessington, her family and ministry.</p></div>
-          <div class="centre"><div class="num">40</div><h3>Rahamath Nagar Tuition Centre</h3><p>Karnataka<br>Pray for the children and Mrs. Bharathi, wife of Pastor Sam, her family and ministry.</p></div>
-          <div class="centre"><div class="num">10</div><h3>Umarkot Tuition Centre</h3><p>Odisha<br>Pray for the children and Mrs. Tamil Selvi, wife of Pastor C. Vaira Muthu, her family and ministry.</p></div>
-          <div class="centre"><div class="num">22</div><h3>Virusampatti Tuition Centre</h3><p>Tamil Nadu<br>Pray for the children and Ms. A. Jenifer, daughter of Pastor Abraham Lingan, her studies and ministry.</p></div>
+          <div class="centre"><img src="assets/children-tuition-1.png" alt="Yerappanahalli Tuition Centre" loading="lazy"><div class="num">24</div><h3>Yerappanahalli Tuition Centre</h3><p>Karnataka<br>Pray for the children and Mrs. Lydia Blessington, her family and ministry.</p></div>
+          <div class="centre"><img src="assets/gallery/images/Rahamath%20nagar%20tuition%20center.jpeg" alt="Rahamath Nagar Tuition Centre" loading="lazy"><div class="num">40</div><h3>Rahamath Nagar Tuition Centre</h3><p>Karnataka<br>Pray for the children and Mrs. Bharathi, wife of Pastor Sam, her family and ministry.</p></div>
+          <div class="centre"><img src="assets/gallery/images/Umarkot%20Odisha.jpeg" alt="Umarkot Tuition Centre" loading="lazy"><div class="num">10</div><h3>Umarkot Tuition Centre</h3><p>Odisha<br>Pray for the children and Mrs. Tamil Selvi, wife of Pastor C. Vaira Muthu, her family and ministry.</p></div>
+          <div class="centre"><img src="assets/gallery/images/Virusampatti%20tution%20centre/1.jpeg" alt="Virusampatti Tuition Centre" loading="lazy"><div class="num">22</div><h3>Virusampatti Tuition Centre</h3><p>Tamil Nadu<br>Pray for the children and Ms. A. Jenifer, daughter of Pastor Abraham Lingan, her studies and ministry.</p></div>
         </div>
       </div>
     </section>
-    <section class="cream" id="prayer">
-      <div class="wrap">
-        <div class="section-head"><div class="eyebrow">Prayer & Partnership</div><h2>Prayer Requests</h2>
-          <p>Please join us in remembering these people and ministries.</p></div>
-        <div class="prayer-list">
-          <article class="prayer-item"><h3>Jaypore Tailoring Project – Odisha</h3><p>Pray for all 3 women attending the tailoring project, Mrs. Elizabeth, wife of Pastor Abraham, her family, and her ministry.</p></article>
-          <article class="prayer-item"><h3>Promotion Staff – Mr. Rivington Jebaraj</h3><p>Nagercoil, Tamil Nadu. Pray for him, his family, his three married children, and his ministry in Nagercoil.</p></article>
-          <article class="prayer-item"><h3>Mr. Vijaya Sankar</h3><p>Pray for his family and ministry, his wife who is working as a teacher, and his son’s studies.</p></article>
-          <article class="prayer-item"><h3>Mrs. Suji – Honorary Staff</h3><p>Pray for her family, her three married children, and her ministry.</p></article>
-          <article class="prayer-item"><h3>Mrs. Priscilla – Honorary Staff, Bangalore</h3><p>Pray for her family, her two children who are pursuing their studies, and her ministry in Karnataka.</p></article>
-          <article class="prayer-item"><h3>Honorary Accountant</h3><p>Pray for his continued support and guidance, as well as for his family.</p></article>
-          <article class="prayer-item"><h3>UGMS Donors</h3><p>Pray for all UGMS donors, their families, and their continued support and commitment to the ministry.</p></article>
-          <article class="prayer-item"><h3>Gospel Letter – First Edition</h3><p>Pray for the successful publication and release of the first edition of the Gospel Letter and for God's guidance upon the editorial team.</p></article>
-          <article class="prayer-item"><h3>New Ministries</h3><p>Pray for the opening of new mission fields, the appointment of new missionaries, the establishment of new tuition centres, and the recruitment of new Promotion Staff.</p></article>
-          <article class="prayer-item"><h3>UGMS Financial Needs & Christmas Gifts</h3><p>Pray that God will provide sufficient financial resources for UGMS to meet this month's salary requirement. Pray for the provision of Christmas gifts and the fulfilment of other needs of UGMS.</p></article>
-          <article class="prayer-item"><h3>Permanent 12A Exemption</h3><p>UGMS reports that provisional 12A registration has been received and an application for permanent 12A registration has been made. Pray for successful completion and timely approval.</p></article>
-          <article class="prayer-item"><h3>UGMS Bank Online Services</h3><p>Pray for successful implementation and smooth functioning of UGMS banking online service, enabling convenient and secure financial transactions.</p></article>
-        </div>
-        <div style="margin-top:28px;text-align:center"><a class="btn" href="mailto:ugmsfoundergs@gmail.com?subject=UGMS%20Prayer%20Requests">Contact UGMS for Prayer Updates</a></div>
-      </div>
-    </section>
-    <section id="people" class="cream">
+    <section id="people">
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">People Who Serve</div><h2>Staff & Leadership</h2></div>
         <div class="directory">
-          <article class="person"><h3>Mr. Rivington Jebaraj</h3><p>Promotion Staff – Nagercoil, Tamil Nadu.</p></article>
-          <article class="person"><h3>Mr. Vijaya Sankar</h3><p>Staff and ministry support.</p></article>
-          <article class="person"><h3>Mrs. Suji</h3><p>Honorary Staff.</p></article>
-          <article class="person"><h3>Mrs. Priscilla</h3><p>Honorary Staff – Bangalore.</p></article>
-          <article class="person"><h3>Honorary Accountant</h3><p>Pray for continued support and guidance.</p></article>
+          <article class="person"><h3>Mr. Rivington Jebaraj</h3><p><b>Promotion Staff – Nagercoil, Tamil Nadu.</b><br>Pray for him, his family, his three married children, and his ministry in Nagercoil.</p></article>
+          <article class="person"><h3>Mr. Vijaya Sankar</h3><p><b>Staff and ministry support.</b><br>Pray for his family and ministry, his wife who is working as a teacher, and his son’s studies.</p></article>
+          <article class="person"><h3>Mrs. Suji</h3><p><b>Honorary Staff.</b><br>Pray for her family, her three married children, and her ministry.</p></article>
+          <article class="person"><h3>Mrs. Priscilla</h3><p><b>Honorary Staff – Bangalore.</b><br>Pray for her family, her two children who are pursuing their studies, and her ministry in Karnataka.</p></article>
+          <article class="person"><h3>Honorary Accountant</h3><p>Pray for his continued support and guidance, as well as for his family.</p></article>
         </div>
         <div class="section-head" style="margin:38px auto 22px"><h2 style="font-size:30px">Governing Body</h2></div>
         <div class="directory">
@@ -317,10 +312,27 @@
         <img class="leadership-photo" src="assets/general-body.png" alt="UGMS General Body group photograph" loading="lazy">
       </div>
     </section>
+    <section class="cream" id="prayer">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Prayer & Partnership</div><h2>Prayer Requests</h2>
+          <p>Please join us in remembering these people and ministries.</p></div>
+        <div class="prayer-list">
+          <article class="prayer-item"><h3>Jaypore Tailoring Project – Odisha</h3><p>Pray for all 3 women attending the tailoring project, Mrs. Elizabeth, wife of Pastor Abraham, her family, and her ministry.</p></article>
+          <article class="prayer-item"><h3>UGMS Donors</h3><p>Pray for all UGMS donors, their families, and their continued support and commitment to the ministry.</p></article>
+          <article class="prayer-item"><h3>Gospel Letter – First Edition</h3><p>Pray for the successful publication and release of the first edition of the Gospel Letter and for God's guidance upon the editorial team.</p></article>
+          <article class="prayer-item"><h3>New Ministries</h3><p>Pray for the opening of new mission fields, the appointment of new missionaries, the establishment of new tuition centres, and the recruitment of new Promotion Staff.</p></article>
+          <article class="prayer-item"><h3>UGMS Financial Needs & Christmas Gifts</h3><p>Pray that God will provide sufficient financial resources for UGMS to meet this month's salary requirement. Pray for the provision of Christmas gifts and the fulfilment of other needs of UGMS.</p></article>
+          <article class="prayer-item"><h3>Permanent 12A Exemption</h3><p>UGMS reports that provisional 12A registration has been received and an application for permanent 12A registration has been made. Pray for successful completion and timely approval.</p></article>
+          <article class="prayer-item"><h3>UGMS Bank Online Services</h3><p>Pray for successful implementation and smooth functioning of UGMS banking online service, enabling convenient and secure financial transactions.</p></article>
+        </div>
+        <div style="margin-top:28px;text-align:center"><a class="btn" href="mailto:ugmsfoundergs@gmail.com?subject=UGMS%20Prayer%20Requests">Contact UGMS for Prayer Updates</a></div>
+      </div>
+    </section>
 
     <section id="gallery">
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">In Pictures</div><h2>UGMS Ministry Gallery</h2></div>
+        <div class="gallery-wrap" id="galleryWrap">
         <div class="gallery">
           <figure><img src="assets/gallery/images/Pastor%20Basawaraj%20Bidar.jpeg" alt="Pastor Basawaraj Bidar" loading="lazy"><figcaption>Pastor Basawaraj Bidar</figcaption></figure>
           <figure><img src="assets/gallery/images/Rahamath%20nagar%20tuition%20center.jpeg" alt="Rahamath nagar tuition center" loading="lazy"><figcaption>Rahamath nagar tuition center</figcaption></figure>
@@ -363,7 +375,6 @@
           <figure><img src="assets/gallery/images/Velappana%20halli/7.jpeg" alt="Velappana halli photo 7" loading="lazy"><figcaption>Velappana halli</figcaption></figure>
           <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/1.mp4" aria-label="Velappana halli video 1"></video><figcaption>Velappana halli — video 1</figcaption></figure>
           <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/3.mp4" aria-label="Velappana halli video 2"></video><figcaption>Velappana halli — video 2</figcaption></figure>
-          <figure><video controls preload="metadata" playsinline src="assets/gallery/videos/Velappana%20halli/4.mp4" aria-label="Velappana halli video 3"></video><figcaption>Velappana halli — video 3</figcaption></figure>
         </div>
         <h3 class="gallery-title">Virusampatti tution centre</h3>
         <div class="gallery">
@@ -371,6 +382,8 @@
           <figure><img src="assets/gallery/images/Virusampatti%20tution%20centre/2.jpeg" alt="Virusampatti tution centre photo 2" loading="lazy"><figcaption>Virusampatti tution centre</figcaption></figure>
           <figure><img src="assets/gallery/images/Virusampatti%20tution%20centre/3.jpeg" alt="Virusampatti tution centre photo 3" loading="lazy"><figcaption>Virusampatti tution centre</figcaption></figure>
         </div>
+        </div>
+        <button class="btn gallery-more" id="galleryMore" type="button">Show all photos &amp; videos</button>
       </div>
     </section>
 
@@ -417,6 +430,14 @@
     <button class="lb-next" aria-label="Next photo">&#8250;</button>
   </div>
   <script>
+    (function(){
+      const wrap=document.getElementById("galleryWrap"),btn=document.getElementById("galleryMore");
+      if(!wrap||!btn)return;
+      const items=[...wrap.querySelectorAll("figure")],LIMIT=9;
+      items.forEach((f,i)=>{if(i>=LIMIT)f.classList.add("extra")});
+      wrap.querySelectorAll(".gallery").forEach(g=>{if(!g.querySelector("figure:not(.extra)")){g.classList.add("extra");const t=g.previousElementSibling;if(t&&t.classList.contains("gallery-title"))t.classList.add("extra")}});
+      btn.addEventListener("click",()=>{const open=wrap.classList.toggle("expanded");btn.textContent=open?"Show fewer":"Show all photos & videos"});
+    })();
     (function(){
       const imgs=[...document.querySelectorAll(".gallery img")];
       const lb=document.getElementById("lightbox"),big=lb.querySelector("img"),cap=lb.querySelector("p");
