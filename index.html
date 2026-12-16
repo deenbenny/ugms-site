@@ -286,10 +286,11 @@
     .btn-ghost:hover{background:var(--green);color:#fff}
     @media(max-width:700px){.letters{grid-template-columns:1fr}}
     .lang-btn{background:transparent;border:1px solid currentColor;color:inherit;font:inherit;font-weight:700;padding:1px 10px;border-radius:12px;cursor:pointer}
+    .lang-btn{appearance:auto;padding:2px 6px;background:#fff;color:#3d0f38}
     .lang-btn:hover,.lang-btn:focus-visible{background:#fff;color:#3d0f38}
-    html[lang="ta"] body{line-height:1.75}
-    html[lang="ta"] *{letter-spacing:0!important}
-    html[lang="ta"] h1{font-size:clamp(26px,3.4vw,38px)}
+    html[lang="ta"] body,html[lang="kn"] body,html[lang="hi"] body{line-height:1.75}
+    html[lang="ta"] *,html[lang="kn"] *,html[lang="hi"] *{letter-spacing:0!important}
+    html[lang="ta"] h1,html[lang="kn"] h1,html[lang="hi"] h1{font-size:clamp(26px,3.4vw,38px)}
     .centres.single{grid-template-columns:minmax(0,340px)!important;justify-content:center}
     .hero-inner>*,.about-grid>*,.values>*,.stats-grid>*,.letters>*,.prayer-grid>*,.directory>*,.centres>*,.cards>*{min-width:0}
     h1,h2,h3,p,li,figcaption,.value span,.value b{overflow-wrap:anywhere}
@@ -298,7 +299,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="topbar"><div class="wrap"><span>Sharing the love of Christ through mission and service</span><span>✉ ugmsfoundergs@gmail.com &nbsp; | &nbsp; ☎ +91 96205 91818 &nbsp; | &nbsp; <button class="lang-btn" id="langBtn" type="button" lang="ta" aria-label="Switch language to Tamil">தமிழ்</button></span></div></div>
+  <div class="topbar"><div class="wrap"><span>Sharing the love of Christ through mission and service</span><span>✉ ugmsfoundergs@gmail.com &nbsp; | &nbsp; ☎ +91 96205 91818 &nbsp; | &nbsp; <select class="lang-btn" id="langSel" aria-label="Language" translate="no"><option value="en" lang="en">English</option><option value="ta" lang="ta">தமிழ்</option><option value="kn" lang="kn">ಕನ್ನಡ</option><option value="hi" lang="hi">हिन्दी</option></select></span></div></div>
   <header>
     <div class="wrap nav">
       <a class="brand" href="#home"><img width="256" height="256" src="assets/logo.jpg" alt="UGMS logo"><div><strong translate="no">United Gospel Missionary Society</strong><span>UGMS</span></div></a>
@@ -576,33 +577,34 @@
   </div>
   <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
   <script>
-    var T=function(s){return window.UGMS_TA&&document.documentElement.lang==="ta"&&window.UGMS_TA[s]||s};
+    var T=function(s){return window.UGMS_CUR&&window.UGMS_CUR[s]||s};
     (function(){
-      const KEY="ugms-lang",btn=document.getElementById("langBtn"),orig=new WeakMap();
+      const KEY="ugms-lang",sel=document.getElementById("langSel"),orig=new WeakMap(),FILES={ta:"UGMS_TA",kn:"UGMS_KN",hi:"UGMS_HI"};
       const norm=s=>s.replace(/\s+/g," ").trim();
-      let rev=null;
-      function load(cb){if(window.UGMS_TA)return cb();const s=document.createElement("script");s.src="assets/i18n-ta.js";s.onload=cb;document.head.appendChild(s)}
+      let rev=null,cur="en";
+      function load(l,cb){if(window[FILES[l]])return cb();const s=document.createElement("script");s.src="assets/i18n-"+l+".js";s.onload=cb;document.head.appendChild(s)}
       function nodes(fn){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE|NOSCRIPT)$/.test(n.parentNode.nodeName)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let n;while(n=w.nextNode())fn(n)}
       function put(n,t){const m=n.data.match(/^(\s*)[\s\S]*?(\s*)$/);n.data=m[1]+t+m[2]}
-      function toTamil(){
-        const D=window.UGMS_TA;
-        nodes(n=>{const k=norm(n.data);if(!k||!D[k]||n.parentNode.closest("[translate=no]"))return;if(!orig.has(n))orig.set(n,k);put(n,D[k]);const p=n.parentNode;if(p.matches&&p.matches(".gallery-title,figcaption"))p.dataset.en=orig.get(n).split(" — ")[0]});
-        document.querySelectorAll("[placeholder],[aria-label]").forEach(e=>["placeholder","aria-label"].forEach(a=>{const v=e.getAttribute(a);if(v&&D[v]){e.dataset["en"+a.replace("-","")]=v;e.setAttribute(a,D[v])}}));
-        document.title=D["UGMS | United Gospel Missionary Society"]
-      }
+      function reverse(){const r={};Object.keys(FILES).forEach(l=>{const D=window[FILES[l]];if(D)for(const k in D)r[D[k]]=k});return r}
       function toEnglish(){
-        const D=window.UGMS_TA;if(!rev){rev={};for(const k in D)rev[D[k]]=k}
+        rev=reverse();
         nodes(n=>{const k=orig.get(n)||rev[norm(n.data)];if(k)put(n,k)});
         document.querySelectorAll("[placeholder],[aria-label]").forEach(e=>["placeholder","aria-label"].forEach(a=>{const v=e.getAttribute(a);if(v&&rev[v])e.setAttribute(a,rev[v])}));
-        document.title="UGMS | United Gospel Missionary Society"
+        document.title="UGMS | United Gospel Missionary Society";window.UGMS_CUR=null
+      }
+      function translate(D){
+        window.UGMS_CUR=D;
+        nodes(n=>{const k=norm(n.data);if(!k||!D[k]||n.parentNode.closest("[translate=no]"))return;if(!orig.has(n))orig.set(n,k);put(n,D[k]);const p=n.parentNode;if(p.matches&&p.matches(".gallery-title,figcaption"))p.dataset.en=orig.get(n).split(" — ")[0]});
+        document.querySelectorAll("[placeholder],[aria-label]").forEach(e=>["placeholder","aria-label"].forEach(a=>{const v=e.getAttribute(a);if(v&&D[v])e.setAttribute(a,D[v])}));
+        document.title=D["UGMS | United Gospel Missionary Society"]
       }
       function setLang(l){
-        const go=()=>{document.documentElement.lang=l;l==="ta"?toTamil():toEnglish();if(btn){btn.textContent=l==="ta"?"English":"தமிழ்";btn.lang=l==="ta"?"en":"ta";btn.setAttribute("aria-label",l==="ta"?"Switch language to English":"Switch language to Tamil")}try{localStorage.setItem(KEY,l)}catch(e){}};
-        l==="ta"?load(go):(window.UGMS_TA?go():(document.documentElement.lang="en",btn&&(btn.textContent="தமிழ்")))
+        const go=()=>{if(cur!=="en")toEnglish();document.documentElement.lang=l;if(l!=="en")translate(window[FILES[l]]);cur=l;if(sel)sel.value=l;try{localStorage.setItem(KEY,l)}catch(e){}};
+        l==="en"?go():load(l,go)
       }
-      if(btn)btn.addEventListener("click",()=>setLang(document.documentElement.lang==="ta"?"en":"ta"));
+      if(sel)sel.addEventListener("change",()=>setLang(sel.value));
       let saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
-      if(saved==="ta")setLang("ta");
+      if(saved&&FILES[saved])setLang(saved);
     })();
   </script>
   <script>
