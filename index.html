@@ -285,9 +285,12 @@
     .btn-ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
     .btn-ghost:hover{background:var(--green);color:#fff}
     @media(max-width:700px){.letters{grid-template-columns:1fr}}
-    .lang-btn{background:transparent;border:1px solid currentColor;color:inherit;font:inherit;font-weight:700;padding:1px 10px;border-radius:12px;cursor:pointer}
-    .lang-btn{appearance:auto;padding:2px 6px;background:#fff;color:#3d0f38}
-    .lang-btn:hover,.lang-btn:focus-visible{background:#fff;color:#3d0f38}
+    .lang-switch{display:inline-flex;border:1px solid currentColor;border-radius:14px;overflow:hidden;vertical-align:middle}
+    .lang-switch button{background:transparent;color:inherit;border:0;font:inherit;font-size:12px;font-weight:700;padding:2px 9px;cursor:pointer;border-right:1px solid rgba(128,128,128,.4)}
+    .lang-switch button:last-child{border-right:0}
+    .lang-switch button:hover{background:rgba(106,27,97,.1)}
+    .lang-switch button[aria-pressed="true"]{background:#6a1b61;color:#fff}
+    .lang-switch button:focus-visible{outline:2px solid #a3278f;outline-offset:-2px}
     html[lang="ta"] body,html[lang="kn"] body,html[lang="hi"] body{line-height:1.75}
     html[lang="ta"] *,html[lang="kn"] *,html[lang="hi"] *{letter-spacing:0!important}
     html[lang="ta"] h1,html[lang="kn"] h1,html[lang="hi"] h1{font-size:clamp(26px,3.4vw,38px)}
@@ -299,7 +302,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="topbar"><div class="wrap"><span>Sharing the love of Christ through mission and service</span><span>✉ ugmsfoundergs@gmail.com &nbsp; | &nbsp; ☎ +91 96205 91818 &nbsp; | &nbsp; <select class="lang-btn" id="langSel" aria-label="Language" translate="no"><option value="en" lang="en">English</option><option value="ta" lang="ta">தமிழ்</option><option value="kn" lang="kn">ಕನ್ನಡ</option><option value="hi" lang="hi">हिन्दी</option></select></span></div></div>
+  <div class="topbar"><div class="wrap"><span>Sharing the love of Christ through mission and service</span><span>✉ ugmsfoundergs@gmail.com &nbsp; | &nbsp; ☎ +91 96205 91818 &nbsp; | &nbsp; <span class="lang-switch" id="langSel" role="group" aria-label="Language" translate="no"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="ta" lang="ta" aria-pressed="false">தமிழ்</button><button type="button" data-lang="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button></span></span></div></div>
   <header>
     <div class="wrap nav">
       <a class="brand" href="#home"><img width="256" height="256" src="assets/logo.jpg" alt="UGMS logo"><div><strong translate="no">United Gospel Missionary Society</strong><span>UGMS</span></div></a>
@@ -599,10 +602,10 @@
         document.title=D["UGMS | United Gospel Missionary Society"]
       }
       function setLang(l){
-        const go=()=>{if(cur!=="en")toEnglish();document.documentElement.lang=l;if(l!=="en")translate(window[FILES[l]]);cur=l;if(sel)sel.value=l;try{localStorage.setItem(KEY,l)}catch(e){}};
+        const go=()=>{if(cur!=="en")toEnglish();document.documentElement.lang=l;if(l!=="en")translate(window[FILES[l]]);cur=l;if(sel)sel.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));try{localStorage.setItem(KEY,l)}catch(e){}};
         l==="en"?go():load(l,go)
       }
-      if(sel)sel.addEventListener("change",()=>setLang(sel.value));
+      if(sel)sel.addEventListener("click",e=>{const b=e.target.closest("button[data-lang]");if(b)setLang(b.dataset.lang)});
       let saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
       if(saved&&FILES[saved])setLang(saved);
     })();
