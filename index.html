@@ -291,6 +291,9 @@
     html[lang="ta"] *{letter-spacing:0!important}
     html[lang="ta"] h1{font-size:clamp(26px,3.4vw,38px)}
     .centres.single{grid-template-columns:minmax(0,340px)!important;justify-content:center}
+    .hero-inner>*,.about-grid>*,.values>*,.stats-grid>*,.letters>*,.prayer-grid>*,.directory>*,.centres>*,.cards>*{min-width:0}
+    h1,h2,h3,p,li,figcaption,.value span,.value b{overflow-wrap:anywhere}
+    @media(max-width:700px){.hero-inner{grid-template-columns:minmax(0,1fr)}}
   </style>
 </head>
 <body>
