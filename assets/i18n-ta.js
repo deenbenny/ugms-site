@@ -206,5 +206,9 @@ window.UGMS_TA={
 "Previous photo": "முந்தைய புகைப்படம்",
 "Next photo": "அடுத்த புகைப்படம்",
 "Back to top": "மேலே செல்ல",
-"UGMS | United Gospel Missionary Society": "UGMS | யுனைடெட் காஸ்பல் மிஷனரி சொசைட்டி"
+"UGMS | United Gospel Missionary Society": "UGMS | யுனைடெட் காஸ்பல் மிஷனரி சொசைட்டி",
+"Skills & Livelihood": "திறன்களும் வாழ்வாதாரமும்",
+"Our Tailoring Centre": "எங்கள் தையல் பயிற்சி மையம்",
+"Jaypore Tailoring Centre": "ஜெய்ப்பூர் தையல் பயிற்சி மையம்",
+"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "தையல் பயிற்சி மையத்தில் பங்கேற்கும் 4 பெண்களுக்காகவும், போதகர் ஆபிரகாமின் மனைவி திருமதி எலிசபெத், அவரது குடும்பம் மற்றும் ஊழியத்திற்காகவும் ஜெபியுங்கள்."
 };
