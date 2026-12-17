@@ -291,8 +291,8 @@
     .lang-switch button:hover{background:rgba(106,27,97,.1)}
     .lang-switch button[aria-pressed="true"]{background:#6a1b61;color:#fff}
     .lang-switch button:focus-visible{outline:2px solid #a3278f;outline-offset:-2px}
-    html[lang="ta"] body,html[lang="kn"] body,html[lang="hi"] body{line-height:1.75}
-    html[lang="ta"] *,html[lang="kn"] *,html[lang="hi"] *{letter-spacing:0!important}
+    html[lang="ta"] body,html[lang="kn"] body,html[lang="hi"] body,html[lang="or"] body{line-height:1.75}
+    html[lang="ta"] *,html[lang="kn"] *,html[lang="hi"] *,html[lang="or"] *{letter-spacing:0!important}
     .centres.single{grid-template-columns:minmax(0,340px)!important;justify-content:center}
     .hero-inner>*,.about-grid>*,.values>*,.stats-grid>*,.letters>*,.prayer-grid>*,.directory>*,.centres>*,.cards>*{min-width:0}
     h1,h2,h3,p,li,figcaption,.value span,.value b{overflow-wrap:anywhere}
@@ -301,7 +301,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="topbar"><div class="wrap"><span>Sharing the love of Christ through mission and service</span><span>✉ ugmsfoundergs@gmail.com &nbsp; | &nbsp; ☎ +91 96205 91818 &nbsp; | &nbsp; <span class="lang-switch" id="langSel" role="group" aria-label="Language" translate="no"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="ta" lang="ta" aria-pressed="false">தமிழ்</button><button type="button" data-lang="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button></span></span></div></div>
+  <div class="topbar"><div class="wrap"><span>Sharing the love of Christ through mission and service</span><span>✉ ugmsfoundergs@gmail.com &nbsp; | &nbsp; ☎ +91 96205 91818 &nbsp; | &nbsp; <span class="lang-switch" id="langSel" role="group" aria-label="Language" translate="no"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="ta" lang="ta" aria-pressed="false">தமிழ்</button><button type="button" data-lang="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button><button type="button" data-lang="or" lang="or" aria-pressed="false">ଓଡ଼ିଆ</button></span></span></div></div>
   <header>
     <div class="wrap nav">
       <a class="brand" href="#home"><img width="256" height="256" src="assets/logo.jpg" alt="UGMS logo"><div><strong translate="no">United Gospel Missionary Society</strong><span>UGMS</span></div></a>
@@ -581,7 +581,7 @@
   <script>
     var T=function(s){return window.UGMS_CUR&&window.UGMS_CUR[s]||s};
     (function(){
-      const KEY="ugms-lang",sel=document.getElementById("langSel"),orig=new WeakMap(),FILES={ta:"UGMS_TA",kn:"UGMS_KN",hi:"UGMS_HI"};
+      const KEY="ugms-lang",sel=document.getElementById("langSel"),orig=new WeakMap(),FILES={ta:"UGMS_TA",kn:"UGMS_KN",hi:"UGMS_HI",or:"UGMS_OR"};
       const norm=s=>s.replace(/\s+/g," ").trim();
       let rev=null,cur="en";
       function load(l,cb){if(window[FILES[l]])return cb();const s=document.createElement("script");s.src="assets/i18n-"+l+".js";s.onload=cb;document.head.appendChild(s)}
