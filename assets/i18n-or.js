@@ -210,5 +210,11 @@ window.UGMS_OR={
 "Skills & Livelihood": "ଦକ୍ଷତା ଓ ଜୀବିକା",
 "Our Tailoring Centre": "ଆମ ସିଲେଇ କେନ୍ଦ୍ର",
 "Jaypore Tailoring Centre": "ଜୟପୁର ସିଲେଇ କେନ୍ଦ୍ର",
-"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "ସିଲେଇ କେନ୍ଦ୍ରରେ ଅଂଶଗ୍ରହଣ କରୁଥିବା 4 ଜଣ ମହିଳାଙ୍କ ପାଇଁ, ଏବଂ ପାଷ୍ଟର ଅବ୍ରାହାମଙ୍କ ପତ୍ନୀ ଶ୍ରୀମତୀ ଏଲିଜାବେଥ୍, ତାଙ୍କ ପରିବାର ଓ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।"
+"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "ସିଲେଇ କେନ୍ଦ୍ରରେ ଅଂଶଗ୍ରହଣ କରୁଥିବା 4 ଜଣ ମହିଳାଙ୍କ ପାଇଁ, ଏବଂ ପାଷ୍ଟର ଅବ୍ରାହାମଙ୍କ ପତ୍ନୀ ଶ୍ରୀମତୀ ଏଲିଜାବେଥ୍, ତାଙ୍କ ପରିବାର ଓ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।",
+"Mrs. Tamil Selvi": "ଶ୍ରୀମତୀ ତମିଳ୍ ସେଲ୍ଭି",
+"Tuition Teacher – Umarkot, Odisha": "ଟ୍ୟୁସନ୍ ଶିକ୍ଷୟିତ୍ରୀ – ଉମରକୋଟ, ଓଡ଼ିଶା",
+"Pray for her, her family, the children of the Umarkot tuition centre, and her ministry.": "ତାଙ୍କ ପାଇଁ, ତାଙ୍କ ପରିବାର, ଉମରକୋଟ ଟ୍ୟୁସନ୍ କେନ୍ଦ୍ରର ପିଲାମାନଙ୍କ ପାଇଁ ଏବଂ ତାଙ୍କ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।",
+"Sis. A. Jenifer": "ଭଉଣୀ ଏ. ଜେନିଫର୍",
+"Daughter of Pastor Abraham Lingan – Vilathikulam, Tamil Nadu": "ପାଷ୍ଟର ଅବ୍ରହାମ ଲିଙ୍ଗନଙ୍କ ଝିଅ – ବିଳାଥିକୁଳମ, ତାମିଲନାଡୁ",
+"Pray for her studies and ministry.": "ତାଙ୍କ ପାଠ ଏବଂ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।"
 };

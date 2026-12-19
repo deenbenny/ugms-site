@@ -210,5 +210,11 @@ window.UGMS_KN={
 "Skills & Livelihood": "ಕೌಶಲ್ಯ ಮತ್ತು ಜೀವನೋಪಾಯ",
 "Our Tailoring Centre": "ನಮ್ಮ ಹೊಲಿಗೆ ಕೇಂದ್ರ",
 "Jaypore Tailoring Centre": "ಜೈಪೋರ್ ಹೊಲಿಗೆ ಕೇಂದ್ರ",
-"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "ಹೊಲಿಗೆ ಕೇಂದ್ರದಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತಿರುವ 4 ಮಹಿಳೆಯರಿಗಾಗಿ, ಮತ್ತು ಪಾಸ್ಟರ್ ಅಬ್ರಹಾಂ ಅವರ ಪತ್ನಿ ಶ್ರೀಮತಿ ಎಲಿಜಬೆತ್, ಅವರ ಕುಟುಂಬ ಮತ್ತು ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ."
+"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "ಹೊಲಿಗೆ ಕೇಂದ್ರದಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತಿರುವ 4 ಮಹಿಳೆಯರಿಗಾಗಿ, ಮತ್ತು ಪಾಸ್ಟರ್ ಅಬ್ರಹಾಂ ಅವರ ಪತ್ನಿ ಶ್ರೀಮತಿ ಎಲಿಜಬೆತ್, ಅವರ ಕುಟುಂಬ ಮತ್ತು ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ.",
+"Mrs. Tamil Selvi": "ಶ್ರೀಮತಿ ತಮಿಳ್ ಸೆಲ್ವಿ",
+"Tuition Teacher – Umarkot, Odisha": "ಟ್ಯೂಷನ್ ಶಿಕ್ಷಕಿ – ಉಮರ್‌ಕೋಟ್, ಒಡಿಶಾ",
+"Pray for her, her family, the children of the Umarkot tuition centre, and her ministry.": "ಅವರಿಗಾಗಿ, ಅವರ ಕುಟುಂಬಕ್ಕಾಗಿ, ಉಮರ್‌ಕೋಟ್ ಟ್ಯೂಷನ್ ಕೇಂದ್ರದ ಮಕ್ಕಳಿಗಾಗಿ ಮತ್ತು ಅವರ ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ.",
+"Sis. A. Jenifer": "ಸಹೋದರಿ ಎ. ಜೆನಿಫರ್",
+"Daughter of Pastor Abraham Lingan – Vilathikulam, Tamil Nadu": "ಪಾಸ್ಟರ್ ಅಬ್ರಹಾಂ ಲಿಂಗನ್ ಅವರ ಮಗಳು – ವಿಲಾತಿಕುಲಂ, ತಮಿಳುನಾಡು",
+"Pray for her studies and ministry.": "ಅವರ ಓದು ಮತ್ತು ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ."
 };

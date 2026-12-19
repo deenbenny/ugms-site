@@ -210,5 +210,11 @@ window.UGMS_TA={
 "Skills & Livelihood": "திறன்களும் வாழ்வாதாரமும்",
 "Our Tailoring Centre": "எங்கள் தையல் பயிற்சி மையம்",
 "Jaypore Tailoring Centre": "ஜெய்ப்பூர் தையல் பயிற்சி மையம்",
-"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "தையல் பயிற்சி மையத்தில் பங்கேற்கும் 4 பெண்களுக்காகவும், போதகர் ஆபிரகாமின் மனைவி திருமதி எலிசபெத், அவரது குடும்பம் மற்றும் ஊழியத்திற்காகவும் ஜெபியுங்கள்."
+"Pray for the 4 women attending the tailoring centre and Mrs. Elizabeth, wife of Pastor Abraham, her family and ministry.": "தையல் பயிற்சி மையத்தில் பங்கேற்கும் 4 பெண்களுக்காகவும், போதகர் ஆபிரகாமின் மனைவி திருமதி எலிசபெத், அவரது குடும்பம் மற்றும் ஊழியத்திற்காகவும் ஜெபியுங்கள்.",
+"Mrs. Tamil Selvi": "திருமதி தமிழ்ச்செல்வி",
+"Tuition Teacher – Umarkot, Odisha": "டியூஷன் ஆசிரியை – உமர்கோட், ஒடிசா",
+"Pray for her, her family, the children of the Umarkot tuition centre, and her ministry.": "அவருக்காகவும், அவரது குடும்பத்திற்காகவும், உமர்கோட் டியூஷன் மையத்தின் பிள்ளைகளுக்காகவும், அவரது ஊழியத்திற்காகவும் ஜெபியுங்கள்.",
+"Sis. A. Jenifer": "சகோதரி ஏ. ஜெனிஃபர்",
+"Daughter of Pastor Abraham Lingan – Vilathikulam, Tamil Nadu": "போதகர் ஆபிரகாம் லிங்கத்தின் மகள் – விளாத்திகுளம், தமிழ்நாடு",
+"Pray for her studies and ministry.": "அவரது கல்விக்காகவும் ஊழியத்திற்காகவும் ஜெபியுங்கள்."
 };
