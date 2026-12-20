@@ -216,5 +216,8 @@ window.UGMS_KN={
 "Pray for her, her family, the children of the Umarkot tuition centre, and her ministry.": "ಅವರಿಗಾಗಿ, ಅವರ ಕುಟುಂಬಕ್ಕಾಗಿ, ಉಮರ್‌ಕೋಟ್ ಟ್ಯೂಷನ್ ಕೇಂದ್ರದ ಮಕ್ಕಳಿಗಾಗಿ ಮತ್ತು ಅವರ ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ.",
 "Sis. A. Jenifer": "ಸಹೋದರಿ ಎ. ಜೆನಿಫರ್",
 "Daughter of Pastor Abraham Lingan – Vilathikulam, Tamil Nadu": "ಪಾಸ್ಟರ್ ಅಬ್ರಹಾಂ ಲಿಂಗನ್ ಅವರ ಮಗಳು – ವಿಲಾತಿಕುಲಂ, ತಮಿಳುನಾಡು",
-"Pray for her studies and ministry.": "ಅವರ ಓದು ಮತ್ತು ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ."
+"Pray for her studies and ministry.": "ಅವರ ಓದು ಮತ್ತು ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ.",
+"Mrs. Elizabeth": "ಶ್ರೀಮತಿ ಎಲಿಜಬೆತ್",
+"Wife of Pastor Abraham – Jaypore, Koraput – Odisha": "ಪಾಸ್ಟರ್ ಅಬ್ರಹಾಂ ಅವರ ಪತ್ನಿ – ಜೈಪೋರ್, ಕೋರಾಪುಟ್ – ಒಡಿಶಾ",
+"Pray for her, her family, the 4 women attending the tailoring centre, and her ministry.": "ಅವರಿಗಾಗಿ, ಅವರ ಕುಟುಂಬಕ್ಕಾಗಿ, ಹೊಲಿಗೆ ಕೇಂದ್ರದಲ್ಲಿ ಕಲಿಯುತ್ತಿರುವ 4 ಮಹಿಳೆಯರಿಗಾಗಿ ಮತ್ತು ಅವರ ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ."
 };
