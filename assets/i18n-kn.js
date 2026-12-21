@@ -219,5 +219,8 @@ window.UGMS_KN={
 "Pray for her studies and ministry.": "ಅವರ ಓದು ಮತ್ತು ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ.",
 "Mrs. Elizabeth": "ಶ್ರೀಮತಿ ಎಲಿಜಬೆತ್",
 "Wife of Pastor Abraham – Jaypore, Koraput – Odisha": "ಪಾಸ್ಟರ್ ಅಬ್ರಹಾಂ ಅವರ ಪತ್ನಿ – ಜೈಪೋರ್, ಕೋರಾಪುಟ್ – ಒಡಿಶಾ",
-"Pray for her, her family, the 4 women attending the tailoring centre, and her ministry.": "ಅವರಿಗಾಗಿ, ಅವರ ಕುಟುಂಬಕ್ಕಾಗಿ, ಹೊಲಿಗೆ ಕೇಂದ್ರದಲ್ಲಿ ಕಲಿಯುತ್ತಿರುವ 4 ಮಹಿಳೆಯರಿಗಾಗಿ ಮತ್ತು ಅವರ ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ."
+"Pray for her, her family, the 4 women attending the tailoring centre, and her ministry.": "ಅವರಿಗಾಗಿ, ಅವರ ಕುಟುಂಬಕ್ಕಾಗಿ, ಹೊಲಿಗೆ ಕೇಂದ್ರದಲ್ಲಿ ಕಲಿಯುತ್ತಿರುವ 4 ಮಹಿಳೆಯರಿಗಾಗಿ ಮತ್ತು ಅವರ ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ.",
+"Mrs. Bharathi": "ಶ್ರೀಮತಿ ಭಾರತಿ",
+"Tuition Teacher – Rahamath Nagar, Vijayapura, Karnataka": "ಟ್ಯೂಷನ್ ಶಿಕ್ಷಕಿ – ರಹಮತ್ ನಗರ, ವಿಜಯಪುರ, ಕರ್ನಾಟಕ",
+"Pray for her, her family, the children of the Rahamath Nagar tuition centre, and her ministry.": "ಅವರಿಗಾಗಿ, ಅವರ ಕುಟುಂಬಕ್ಕಾಗಿ, ರಹಮತ್ ನಗರ ಟ್ಯೂಷನ್ ಕೇಂದ್ರದ ಮಕ್ಕಳಿಗಾಗಿ ಮತ್ತು ಅವರ ಸೇವೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸಿ."
 };
