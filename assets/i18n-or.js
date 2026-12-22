@@ -222,5 +222,8 @@ window.UGMS_OR={
 "Pray for her, her family, the 4 women attending the tailoring centre, and her ministry.": "ତାଙ୍କ ପାଇଁ, ତାଙ୍କ ପରିବାର, ସିଲେଇ କେନ୍ଦ୍ରରେ ଯୋଗ ଦେଉଥିବା 4 ଜଣ ମହିଳାଙ୍କ ପାଇଁ ଏବଂ ତାଙ୍କ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।",
 "Mrs. Bharathi": "ଶ୍ରୀମତୀ ଭାରତୀ",
 "Tuition Teacher – Rahamath Nagar, Vijayapura, Karnataka": "ଟ୍ୟୁସନ୍ ଶିକ୍ଷୟିତ୍ରୀ – ରହମତ ନଗର, ବିଜୟପୁରା, କର୍ଣ୍ଣାଟକ",
-"Pray for her, her family, the children of the Rahamath Nagar tuition centre, and her ministry.": "ତାଙ୍କ ପାଇଁ, ତାଙ୍କ ପରିବାର, ରହମତ ନଗର ଟ୍ୟୁସନ୍ କେନ୍ଦ୍ରର ପିଲାମାନଙ୍କ ପାଇଁ ଏବଂ ତାଙ୍କ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।"
+"Pray for her, her family, the children of the Rahamath Nagar tuition centre, and her ministry.": "ତାଙ୍କ ପାଇଁ, ତାଙ୍କ ପରିବାର, ରହମତ ନଗର ଟ୍ୟୁସନ୍ କେନ୍ଦ୍ରର ପିଲାମାନଙ୍କ ପାଇଁ ଏବଂ ତାଙ୍କ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।",
+"Mrs. Lydia Blessington": "ଶ୍ରୀମତୀ ଲିଡିଆ ବ୍ଲେସିଂଟନ୍",
+"Tuition Teacher – Yerappanahalli, Karnataka": "ଟ୍ୟୁସନ୍ ଶିକ୍ଷୟିତ୍ରୀ – ୟେରପ୍ପନହଲ୍ଲି, କର୍ଣ୍ଣାଟକ",
+"Pray for her, her family, the children of the Yerappanahalli tuition centre, and her ministry.": "ତାଙ୍କ ପାଇଁ, ତାଙ୍କ ପରିବାର, ୟେରପ୍ପନହଲ୍ଲି ଟ୍ୟୁସନ୍ କେନ୍ଦ୍ରର ପିଲାମାନଙ୍କ ପାଇଁ ଏବଂ ତାଙ୍କ ସେବା ପାଇଁ ପ୍ରାର୍ଥନା କରନ୍ତୁ।"
 };
