@@ -161,6 +161,7 @@ window.UGMS_OR={
 "Tailoring Project, Jaypore, Koraput, Odisha": "ସିଲେଇ ପ୍ରଶିକ୍ଷଣ ପ୍ରକଳ୍ପ, ଜୟପୁର, କୋରାପୁଟ, ଓଡ଼ିଶା",
 "Tailoring Project, Jaypore, Koraput, Odisha — video 1": "ସିଲେଇ ପ୍ରଶିକ୍ଷଣ ପ୍ରକଳ୍ପ, ଜୟପୁର, କୋରାପୁଟ, ଓଡ଼ିଶା — ଭିଡିଓ 1",
 "Virusampatti Field, Tamil Nadu": "ବିରୁସମ୍ପଟ୍ଟି ସେବା କ୍ଷେତ୍ର, ତାମିଲନାଡୁ",
+"Jail Ministry, Odisha": "କାରାଗାର ସେବା, ଓଡ଼ିଶା",
 "Show all photos & videos": "ସମସ୍ତ ଫଟୋ ଓ ଭିଡିଓ ଦେଖାନ୍ତୁ",
 "Show fewer": "କମ୍ ଦେଖାନ୍ତୁ",
 "Support the mission": "ସେବାକୁ ସମର୍ଥନ କରନ୍ତୁ",

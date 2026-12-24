@@ -161,6 +161,7 @@ window.UGMS_HI={
 "Tailoring Project, Jaypore, Koraput, Odisha": "सिलाई प्रशिक्षण परियोजना, जयपुर, कोरापुट, ओडिशा",
 "Tailoring Project, Jaypore, Koraput, Odisha — video 1": "सिलाई प्रशिक्षण परियोजना, जयपुर, कोरापुट, ओडिशा — वीडियो 1",
 "Virusampatti Field, Tamil Nadu": "विरुसम्पट्टी सेवा क्षेत्र, तमिलनाडु",
+"Jail Ministry, Odisha": "जेल सेवकाई, ओडिशा",
 "Show all photos & videos": "सभी तस्वीरें और वीडियो दिखाएँ",
 "Show fewer": "कम दिखाएँ",
 "Support the mission": "सेवकाई में सहयोग करें",

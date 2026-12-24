@@ -161,6 +161,7 @@ window.UGMS_TA={
 "Tailoring Project, Jaypore, Koraput, Odisha": "தையல் பயிற்சித் திட்டம், ஜெய்ப்பூர், கோராபுட், ஒடிசா",
 "Tailoring Project, Jaypore, Koraput, Odisha — video 1": "தையல் பயிற்சித் திட்டம், ஜெய்ப்பூர், கோராபுட், ஒடிசா — காணொளி 1",
 "Virusampatti Field, Tamil Nadu": "விருசம்பட்டி ஊழியப் பகுதி, தமிழ்நாடு",
+"Jail Ministry, Odisha": "சிறைச்சாலை ஊழியம், ஒடிசா",
 "Show all photos & videos": "எல்லாப் புகைப்படங்களையும் காணொளிகளையும் காட்டு",
 "Show fewer": "குறைவாகக் காட்டு",
 "Support the mission": "ஊழியத்தை ஆதரியுங்கள்",

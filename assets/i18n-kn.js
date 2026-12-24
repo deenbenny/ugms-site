@@ -161,6 +161,7 @@ window.UGMS_KN={
 "Tailoring Project, Jaypore, Koraput, Odisha": "ಹೊಲಿಗೆ ತರಬೇತಿ ಯೋಜನೆ, ಜೈಪೋರ್, ಕೋರಾಪುಟ್, ಒಡಿಶಾ",
 "Tailoring Project, Jaypore, Koraput, Odisha — video 1": "ಹೊಲಿಗೆ ತರಬೇತಿ ಯೋಜನೆ, ಜೈಪೋರ್, ಕೋರಾಪುಟ್, ಒಡಿಶಾ — ವೀಡಿಯೊ 1",
 "Virusampatti Field, Tamil Nadu": "ವಿರುಸಂಪಟ್ಟಿ ಸೇವಾ ಕ್ಷೇತ್ರ, ತಮಿಳುನಾಡು",
+"Jail Ministry, Odisha": "ಜೈಲು ಸೇವೆ, ಒಡಿಶಾ",
 "Show all photos & videos": "ಎಲ್ಲಾ ಚಿತ್ರಗಳು ಮತ್ತು ವೀಡಿಯೊಗಳನ್ನು ತೋರಿಸಿ",
 "Show fewer": "ಕಡಿಮೆ ತೋರಿಸಿ",
 "Support the mission": "ಸೇವೆಯನ್ನು ಬೆಂಬಲಿಸಿ",
